@@ -1,8 +1,15 @@
 allowBuilds:
   esbuild: true
   workerd: true
+minimumReleaseAge: 0
 minimumReleaseAgeExclude:
   - '@cloudflare/workers-types@5.20260822.1'
 onlyBuiltDependencies:
   - esbuild
   - workerd
+overrides:
+  fast-uri@>=3.0.0 <3.1.9: ^3.1.9
+  fflate@>=0.7.0 <0.7.5: ^0.7.5
+  source-map-js@>=1.0.0 <1.2.2: ^1.2.2
+  terser@>=5.0.0 <5.51.3: ^5.51.3
+  ws@>=8.0.0 <8.23.0: ^8.23.0

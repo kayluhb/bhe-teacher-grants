@@ -1,3 +1,6 @@
+// Deploys use cloudflare.config.ts (`cf deploy --prebuilt`). This file is kept for
+// Wrangler-only commands: `wrangler types` (cf-typegen/postinstall), `wrangler tail`
+// and `wrangler secret put`/`bulk`. Keep it in sync with cloudflare.config.ts.
 {
   "name": "bhe-teacher-grants",
   "account_id": "28cb21eb78ddb822672cc9e9e1c2606c",

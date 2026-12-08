@@ -19,3 +19,7 @@ npm-debug.log*
 worker-configuration.d.ts
 .vinext/
 .worktrees/
+
+.dev.vars*
+!.dev.vars.example
+.cloudflare/

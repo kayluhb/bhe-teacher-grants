@@ -3,9 +3,12 @@ import {bindings, defineConfig, triggers} from 'cf/config';
 /**
  * Secrets the app reads (see .dev.vars.example). `cf dev` only passes `.dev.vars` values for
  * declared secrets, so declare them in development mode. They are not declared for deploys:
- * there, a declared secret becomes required, and DEV_ROLE is local-only.
+ * there, a declared secret becomes required, and DEV_ROLE is local-only. APP_PUBLIC_URL is here too:
+ * a declared text var is not overridden by `.dev.vars` (Wrangler let `.dev.vars` win), so without this
+ * local dev would build links to the production URL.
  */
 const localDevSecrets = {
+  APP_PUBLIC_URL: bindings.secret(),
   DEV_ROLE: bindings.secret(),
   RESEND_API_KEY: bindings.secret(),
   SENTRY_DSN: bindings.secret(),
